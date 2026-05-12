@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://gist.githubusercontent.com/Defy-cloud/9bf44c7673977bf27ac57ce30235357b/raw/f11a05046d6177a60d0727202ff36209838fc119/Emote%2520Pack%2520FixedV5.6.lua"))()
